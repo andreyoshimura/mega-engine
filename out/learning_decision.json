@@ -1,6 +1,6 @@
 {
-  "timestamp_utc": "2026-11-23T15:07:33.466940+00:00",
-  "timestamp_brt": "23/11/2026 12:07:33",
+  "timestamp_utc": "2026-11-30T15:56:59.985269+00:00",
+  "timestamp_brt": "30/11/2026 12:56:59",
   "action": "hold_current",
   "reasons": [
     "no_effective_change"
